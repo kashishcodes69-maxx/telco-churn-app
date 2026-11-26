@@ -1,0 +1,83 @@
+{
+  "Gender": [
+    "Female",
+    "Male"
+  ],
+  "Senior Citizen": [
+    "No",
+    "Yes"
+  ],
+  "Partner": [
+    "No",
+    "Yes"
+  ],
+  "Dependents": [
+    "No",
+    "Yes"
+  ],
+  "Phone Service": [
+    "No",
+    "Yes"
+  ],
+  "Multiple Lines": [
+    "No",
+    "No phone service",
+    "Yes"
+  ],
+  "Internet Service": [
+    "DSL",
+    "Fiber optic",
+    "No"
+  ],
+  "Online Security": [
+    "No",
+    "No internet service",
+    "Yes"
+  ],
+  "Online Backup": [
+    "No",
+    "No internet service",
+    "Yes"
+  ],
+  "Device Protection": [
+    "No",
+    "No internet service",
+    "Yes"
+  ],
+  "Tech Support": [
+    "No",
+    "No internet service",
+    "Yes"
+  ],
+  "Streaming TV": [
+    "No",
+    "No internet service",
+    "Yes"
+  ],
+  "Streaming Movies": [
+    "No",
+    "No internet service",
+    "Yes"
+  ],
+  "Contract": [
+    "Month-to-month",
+    "One year",
+    "Two year"
+  ],
+  "Paperless Billing": [
+    "No",
+    "Yes"
+  ],
+  "Payment Method": [
+    "Bank transfer (automatic)",
+    "Credit card (automatic)",
+    "Electronic check",
+    "Mailed check"
+  ],
+  "Tenure Group": [
+    "0-1 Year",
+    "1-2 Years",
+    "2-4 Years",
+    "4+ Years"
+  ]
+}
